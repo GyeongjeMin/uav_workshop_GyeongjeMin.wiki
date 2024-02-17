@@ -1,6 +1,5 @@
 # This is my UAV_Report
 
-
 ## About Questions
 
 ### 1. What are some of the different names used to describe UAVs/UAS?
@@ -26,7 +25,17 @@ In the case of Leke theory, drone registration is necessary, but the drone regis
 * Do not fly within 5.5 kilometers (3.5 miles) of airfields or in areas where aircraft are operating.
 * Drones may not be flown near Seoul Plaza, military installations, power plants, or areas of facilities related to national security such as the Blue House. Most of Seoul is designated as prohibited airspace.
 
-![image](https://github.com/GyeongjeMin/uav_workshop_GyeongjeMin/assets/160056608/f839a200-15cf-4759-a431-ed39579ffdda)
+![image](https://github.com/GyeongjeMin/uav_workshop_GyeongjeMin/assets/160056608/98c0bd17-b9fa-4154-b630-0b74153c21bc)
+
+
+
+
+
+
+
+
+
+
 
 
 # This is my UAV_Report
